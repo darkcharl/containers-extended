@@ -1,0 +1,131 @@
+[size=5][b]Containers Extended[/b][/size]
+
+Adds 26 containers that sort your loot as you pick it up: potions, scrolls, books, arrows, weapons, armor, clothing, jewelry, valuables and more. Find them in the world, or use an add-on to start with them.
+
+The main mod uses the game's own sorting (tag filters) and doesn't need Script Extender.
+
+[size=4][b]Which files do I need?[/b][/size]
+[list]
+[*][b]Always:[/b] ContainersExtended (main file).
+[*][b]Containers from the start of a new game:[/b] add Starting Equipment.
+[*][b]Weightless containers:[/b] add Extraplanar.
+[*][b]Everything else is optional.[/b] See Add-ons below.
+[/list]
+
+Prefer a single file? [url=https://www.nexusmods.com/baldursgate3/mods/21781]Containers Extended Compact (Beta)[/url] is a more opinionated all-in-one version that also stacks items. It requires Script Extender. Use one or the other, not both.
+
+[size=4][b]Installing and removing[/b][/size]
+[list]
+[*][b]New game:[/b] recommended.
+[*][b]Existing save:[/b] characters you already have won't receive containers from Starting Equipment. You can use [url=https://www.nexusmods.com/baldursgate3/mods/9394]The Container Container TM[/url], or spawn them with the commands at the end of this page.
+[*][b]Removing:[/b] the main mod can't be safely removed during a playthrough, so please plan ahead. Camp Chest, Extraplanar and Force Sort can be removed at any time.
+[/list]
+
+[size=4][b]Add-ons[/b][/size]
+All of them require the main mod.
+
+[b]Starting Equipment[/b]
+Every player character and companion starts with the full set of portable containers, including a Bag of Holding as a catch-all. The Coffin and the Teddybear are only found in the world.
+
+[b]Extraplanar[/b]
+Makes the containers lighter and the items inside them effectively weightless. Also covers the game's own camp supply sack, alchemy pouch and keychain. If you had items in a container before installing, open it once to apply the effect.
+
+[b]Tutorial Chest[/b]
+Adds a Crate of Containers with a full set to the Tutorial Chest.
+
+[b]Withers[/b]
+Makes Withers a trader who sells the containers.
+
+[b]Vendors[/b]
+Adds the containers to these traders:
+[list]
+[*]Dammon (Druid Grove, Last Light Inn, Baldur's Gate)
+[*]Blurg (Underdark)
+[*]Esther (Rosymorn Monastery Trail)
+[*]Talli (Last Light Inn)
+[*]Danthelon (Wyrm's Crossing)
+[/list]
+[b]Note:[/b] the containers also sort the trader's own stock, so look inside them when you shop.
+
+[b]Camp Chest[/b]
+Containers placed in the camp chest sort its contents too. [b]Warning:[/b] it's aggressive and also takes items out of other bags stored in the chest.
+
+[b]Force Sort[/b]
+Moves items into the containers when the game's own sorting misses them, and tries to stack them. [b]Warning:[/b] it's aggressive, so back up your save and use it at your own risk. Not compatible with [url=https://www.nexusmods.com/baldursgate3/mods/14389]Auto Wares Mod[/url].
+
+[size=4][b]Compatibility[/b][/size]
+[list]
+[*][url=https://www.nexusmods.com/baldursgate3/mods/7891]Simple Sorting Bags[/url] is not compatible.
+[*]Mods that redefine DefaultBoosts on top-level objects such as _Head or _Body can break sorting for some containers, such as the Headwear and Footwear Boxes.
+[/list]
+If you find another conflict, please let me know and I'll add it here.
+
+[size=4][b]Where to find the containers[/b][/size]
+[b]Location spoilers![/b]
+[spoiler]
+[b]Adventuring Tools Bag:[/b] Druid Grove, by the adventurers
+[b]Archery Weapons Chest:[/b] Druid Grove, by Dammon
+[b]Armor Chest:[/b] Blighted Village (Moonhaven), in the blacksmith's basement
+[b]Bag of Holding:[/b] Nautiloid, on the table in the starting chamber. Another one is in the Druid Grove's vault
+[b]Book Bag:[/b] Jergal's chapel, near the table by the bookshelves on the right side
+[b]Cloak Box:[/b] Waukeen's Rest, near Counsellor Florrick
+[b]Coatings Case:[/b] Blighted Village (Moonhaven), in the secret Thayan laboratory
+[b]Coffin:[/b] on the ledge by the other Thayan coffins
+[b]Coin Sack:[/b] Tollhouse, in the secret room of the locked basement
+[b]Dye Rack:[/b] Zhentarim Hideout, by Oskar Fevras
+[b]Explosives Barrel:[/b] Goblin Camp, near the explosives
+[b]Footwear Box:[/b] Waukeen's Rest, near the fallen Mirileth
+[b]Glove Box:[/b] Waukeen's Rest, near Counsellor Florrick
+[b]Grenade Container:[/b] Goblin Camp, on a crate near the explosives
+[b]Headwear Box:[/b] Waukeen's Rest, near Counsellor Florrick
+[b]Instruments Case:[/b] Druid Grove, by Alfira
+[b]Jewelry Box:[/b] Tollhouse, in the secret room of the locked basement
+[b]Melee Weapons Chest:[/b] Blighted Village (Moonhaven), in the blacksmith's basement
+[b]Potion Case:[/b] Blighted Village (Moonhaven), in the secret Thayan laboratory
+[b]Quiver:[/b] by the dead Harpers under the broken bridge, near the hyenas and gnolls
+[b]Scroll Case:[/b] Druid Grove, near the shelves in the hidden room by Nettie
+[b]Shields Chest:[/b] in the secret tunnel to the Druid Grove, by the Rune of the Wolf near the dead human
+[b]Story Items:[/b] on the shelf near Withers' coffin
+[b]Teddybear (toys):[/b] in the tiefling children's hidden cave, near the chest on the ledge
+[b]Thrown Weapons Chest:[/b] Blighted Village (Moonhaven), by the blacksmith
+[b]Wardrobe:[/b] Zhentarim Hideout, in one of the cells
+[/spoiler]
+
+[size=4][b]Spawn commands[/b][/size]
+For existing saves. These need Script Extender. Commands courtesy of Dicey88 and pandavova!
+[spoiler]
+Run the first line in the Script Extender console (server context), then the line for each container you want. They appear at your character's feet.
+[code]x,y,z = Osi.GetPosition(GetHostCharacter())
+
+Adventuring Tools:     Osi.CreateAt("c37f6372-be2c-4a27-9d62-0cfe15e0dae0", x, y, z, 1, 1, "")
+Archery Weapons Chest: Osi.CreateAt("c92f1609-45d1-4b97-8135-20b4473ddfb3", x, y, z, 1, 1, "")
+Armor Chest:           Osi.CreateAt("13adf152-2273-4dd8-a5f6-a9c4e00d6f40", x, y, z, 1, 1, "")
+Bag of Holding:        Osi.CreateAt("6c08cd7c-bc9e-4c2a-aff5-889c8eb9cc27", x, y, z, 1, 1, "")
+Book Bag:              Osi.CreateAt("2626e4de-979a-4c2a-b59a-7e7f89e8e18e", x, y, z, 1, 1, "")
+Cloak Box:             Osi.CreateAt("e3dedb5c-571a-4e98-8ff6-47de32e73dd7", x, y, z, 1, 1, "")
+Coatings Case:         Osi.CreateAt("bc5558b7-1ff8-482b-aa07-f067b78a944e", x, y, z, 1, 1, "")
+Coin Sack:             Osi.CreateAt("0e356085-617d-44a5-bedb-256d31647b86", x, y, z, 1, 1, "")
+Dye Rack:              Osi.CreateAt("6333d107-fc3d-43d3-a2bb-b29f76d434d8", x, y, z, 1, 1, "")
+Explosives Barrel:     Osi.CreateAt("224730ad-64e0-4de6-aaec-3668e77dace2", x, y, z, 1, 1, "")
+Footwear Box:          Osi.CreateAt("5159664a-4998-4ade-ac73-93da44cb2d6f", x, y, z, 1, 1, "")
+Glove Box:             Osi.CreateAt("59adcda4-0efa-4697-8aba-48063e6d7481", x, y, z, 1, 1, "")
+Grenade Container:     Osi.CreateAt("14415b1f-47cf-4672-b2cf-dd8db20a37e4", x, y, z, 1, 1, "")
+Headwear Box:          Osi.CreateAt("c05b14ba-ac1f-4282-8ccc-ccd05af9ecaa", x, y, z, 1, 1, "")
+Instruments Case:      Osi.CreateAt("64fbb743-26d2-434a-8a00-d4bac4835da7", x, y, z, 1, 1, "")
+Jewelry Box:           Osi.CreateAt("a5c85fc6-c7bf-49a8-b74b-5832d7e39d42", x, y, z, 1, 1, "")
+Melee Weapons Chest:   Osi.CreateAt("2e850e24-0c13-49ff-bf51-29948baaf7f4", x, y, z, 1, 1, "")
+Potion Case:           Osi.CreateAt("9624d2e7-ab93-49df-9f34-90dcead9e5d7", x, y, z, 1, 1, "")
+Quiver:                Osi.CreateAt("ec028adf-be8e-468d-81d6-e3a5ea85eae1", x, y, z, 1, 1, "")
+Scroll Case:           Osi.CreateAt("e6ae8c31-f079-4aea-8e87-3b35463518cc", x, y, z, 1, 1, "")
+Shields Chest:         Osi.CreateAt("c56debec-7e08-4efd-8a75-3841ec448033", x, y, z, 1, 1, "")
+Story Items:           Osi.CreateAt("4ad1445d-dafc-456e-84e9-4c71c1ca03a9", x, y, z, 1, 1, "")
+Teddybear:             Osi.CreateAt("4af5ae53-7a6c-4a2d-a196-1b9c5efa00d1", x, y, z, 1, 1, "")
+Thrown Weapons Chest:  Osi.CreateAt("3552b5eb-b261-4f9e-bd46-8830d3f898d1", x, y, z, 1, 1, "")
+Wardrobe:              Osi.CreateAt("8c3d8b21-0fb9-44be-ad00-ef0531fa2f1d", x, y, z, 1, 1, "")[/code]
+Copy only the part starting with Osi.
+[/spoiler]
+
+[size=4][b]Credits and source[/b][/size]
+Shout out to my boy [b]Paramonov[/b] for the substantial help on tagging without breaking other mods! Check out [url=https://mod.io/g/baldursgate3/m/ancient-mega-pack-rel]his Ancient Mega Pack mod[/url], if you haven't already!
+
+The source code is on [url=https://github.com/darkcharl/containers-extended]GitHub[/url].
